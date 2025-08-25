@@ -9,15 +9,15 @@
 
 - 👯 I’m looking to collaborate on **Clouds native Projects**
 
-- 👨‍💻 All of my projects are available at [portfolio link](portfolio link)
+- 👨‍💻 All of my projects are available at [portfolio link]
 
-- 📝 I regularly write articles on [blog link](blog link)
+- 📝 I regularly write articles on blogs
 
 - 💬 Ask me about **Html, Css, React, MySQL**
 
 - 📫 How to reach me **remzbrownny7@gmail.com**
 
-- 📄 Know about my experiences [resume link](resume link)
+- 📄 Know about my experiences [resume link]
 
 - ⚡ Fun fact **I think I am funny**
 
